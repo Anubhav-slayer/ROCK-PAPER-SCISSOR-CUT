@@ -1,0 +1,31 @@
+import random
+def sps():
+    print("WELCOME TO Stone Paper Scissors WORLD")
+    options=["stone", "paper", "scissors"]
+    while True:
+        user=input("Enter stone / paper / scissors: ").lower()
+        comp=random.choice(options)
+        print("You chose:", user)
+        print("Computer chose:", comp)
+        if user == comp:
+            print("Drawwwww!")
+            break
+        elif (user == "stone" and comp == "scissors") or \
+            (user == "paper" and comp == "stone") or \
+            (user == "scissors" and comp == "paper"):
+            print("YOU WIN THE GAMEEEE!!!!")
+            break
+        else:
+            print("OHHH!!! YOU LOST")
+            print("1. PLAY AGAIN")
+            print("2. DECLARE YOURSELF AS LOOSER")
+            ch=int(input("ENTER YOUR CHOICE"))
+            if ch==1:
+                continue
+            elif ch==2:
+                print("YOU ARE A LOSER")
+                break
+            else:
+                print("ENTER VALID INPUT ONLY")
+                break
+sps()
